@@ -33,7 +33,6 @@ module top (
 	);
     assign h_cnt_shifted = h_cnt - 10'd175;
 
-	// REMOVE THIS SHIT
 	// tombol btnU -> satu pulsa lompat (debounce ~10 ms)
     wire ex_white;
     reg [19:0] db_cnt = 20'd0;
